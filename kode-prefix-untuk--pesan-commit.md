@@ -28,7 +28,7 @@ Contoh: chore: Update versi Laravel ke 12.25.0
 Contoh: perf: Mengoptimalkan query database untuk halaman produk
 
 ## Awalan Tambahan
-build: Perubahan yang memengaruhi sistem build atau dependensi eksternal (contoh: npm install, composer update).
+`build`: Perubahan yang memengaruhi sistem build atau dependensi eksternal (contoh: npm install, composer update).
 
 `ci`: Perubahan pada file dan skrip konfigurasi CI/CD (Continuous Integration/Continuous Deployment).
 
