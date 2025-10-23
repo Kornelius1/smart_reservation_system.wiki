@@ -9,7 +9,7 @@ cara 2: katanya paling aman
 - `git stash pop`
 
 cara 3: katanya paling rapi
-- git add .
+- `git add .`
 - `git commit -m "masukkan pesan commit"`
 - `git pull --rebase`
 
