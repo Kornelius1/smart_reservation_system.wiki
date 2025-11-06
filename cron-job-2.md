@@ -1,0 +1,1 @@
+* * * * * cd /path/ke/proyek/smart_reservation_system && php artisan schedule:run >> /dev/null 2>&1
